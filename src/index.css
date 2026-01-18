@@ -1,0 +1,132 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    --primary: 245 58% 51%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222 47% 11%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 245 58% 51%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 245 58% 51%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens */
+    --surface: 210 40% 98%;
+    --surface-elevated: 0 0% 100%;
+    --footer-bg: 222 47% 5%;
+    --footer-foreground: 210 40% 98%;
+    
+    /* Category colors */
+    --category-finance: 245 58% 51%;
+    --category-career: 142 71% 45%;
+    --category-regulations: 25 95% 53%;
+    --category-skills: 199 89% 48%;
+    --category-technology: 280 68% 60%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(222 47% 11% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(222 47% 11% / 0.1), 0 2px 4px -2px hsl(222 47% 11% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(222 47% 11% / 0.1), 0 4px 6px -4px hsl(222 47% 11% / 0.1);
+  }
+
+  .dark {
+    --background: 222 47% 5%;
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 245 58% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 245 58% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 63% 31%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217 33% 17%;
+    --input: 217 33% 17%;
+    --ring: 245 58% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+}
+
+@layer components {
+  .article-content {
+    @apply prose prose-slate max-w-none;
+  }
+
+  .article-content h2 {
+    @apply text-2xl font-bold text-foreground mt-8 mb-4;
+  }
+
+  .article-content h3 {
+    @apply text-xl font-semibold text-foreground mt-6 mb-3;
+  }
+
+  .article-content p {
+    @apply text-muted-foreground leading-relaxed mb-4;
+  }
+
+  .article-content ul {
+    @apply list-disc pl-6 mb-4 space-y-2 text-muted-foreground;
+  }
+
+  .article-content blockquote {
+    @apply border-l-4 border-primary pl-6 py-2 my-6 bg-primary/5 rounded-r-lg italic text-foreground;
+  }
+
+  .active-article {
+    @apply border-l-4 border-primary bg-primary/5;
+  }
+}
